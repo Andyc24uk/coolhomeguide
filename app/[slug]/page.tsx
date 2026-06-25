@@ -66,6 +66,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
+          <EditorsNote />
         </div>
       </header>
 
@@ -165,6 +166,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         </aside>
       </div>
     </article>
+  );
+}
+
+function EditorsNote() {
+  return (
+    <aside className="mt-8 rounded-[1.5rem] border border-ink/10 bg-white/62 p-5 shadow-soft">
+      <p className="text-xs font-bold uppercase tracking-[0.14em] text-terracotta">Editor&apos;s Note</p>
+      <p className="mt-3 font-serif text-lg italic leading-8 text-ink/74">
+        We live in an era where many European homes experience summer temperatures they were never designed for. This guide focuses on practical, realistic solutions for renters and homeowners, not simply recommending expensive equipment.
+      </p>
+    </aside>
   );
 }
 

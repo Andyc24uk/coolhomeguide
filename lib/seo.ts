@@ -18,7 +18,7 @@ export function seo({ title, description, path, type = "website" }: SeoInput): M
   const fullTitle = title.includes(siteConfig.name) ? title : `${title} | ${siteConfig.name}`;
 
   return {
-    title: fullTitle,
+    title: { absolute: fullTitle },
     description,
     alternates: { canonical },
     openGraph: {

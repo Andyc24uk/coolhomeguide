@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LogoMark } from "@/components/LogoMark";
 import { articles } from "@/content/articles";
 import { navLinks, siteConfig } from "@/lib/site";
 
@@ -7,7 +8,10 @@ export function Footer() {
     <footer className="border-t border-ink/10 bg-ink text-paper">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.2fr_1fr_1fr] lg:px-8">
         <div>
-          <p className="font-serif text-2xl font-bold">{siteConfig.name}</p>
+          <div className="flex items-center gap-3">
+            <LogoMark className="h-9 w-9" />
+            <p className="font-serif text-2xl font-bold">{siteConfig.name}</p>
+          </div>
           <p className="mt-3 max-w-sm text-sm leading-6 text-paper/72">{siteConfig.tagline}</p>
           <p className="mt-6 text-xs text-paper/56">Affiliate links may appear on this site. Current product links are placeholders.</p>
         </div>
