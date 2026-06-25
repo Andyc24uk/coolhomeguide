@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(229, 111, 88, 0.16), transparent 28rem),
+    radial-gradient(circle at 88% 6%, rgba(242, 168, 74, 0.2), transparent 24rem),
+    radial-gradient(circle at 82% 72%, rgba(111, 150, 146, 0.12), transparent 28rem),
+    linear-gradient(180deg, #fff8ed 0%, #fbf0df 38%, #f7f0e4 62%, #eef3ef 100%);
+  color: #17202a;
+}
+
+a {
+  text-underline-offset: 0.18em;
+}
+
+.thermal-band {
+  background:
+    linear-gradient(135deg, rgba(229, 111, 88, 0.16), rgba(242, 168, 74, 0.18), rgba(111, 141, 120, 0.12)),
+    repeating-linear-gradient(90deg, rgba(23, 32, 42, 0.04) 0 1px, transparent 1px 44px);
+}
+
+.article-body p {
+  margin-top: 1rem;
+  line-height: 1.78;
+}
+
+.article-body ul {
+  margin-top: 1rem;
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.article-body li {
+  margin-top: 0.5rem;
+}
