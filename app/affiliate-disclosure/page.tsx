@@ -17,6 +17,9 @@ export default function AffiliateDisclosurePage() {
           {siteConfig.name} may earn a commission if you click an affiliate link and buy a product or service. This should not affect the price you pay.
         </p>
         <p>
+          As an Amazon Associate I earn from qualifying purchases.
+        </p>
+        <p>
           At launch, product cards and buttons use placeholder links only. They are included so the site structure is ready for future affiliate partnerships after products and retailers have been reviewed.
         </p>
         <p>

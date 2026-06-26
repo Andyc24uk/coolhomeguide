@@ -1,0 +1,6283 @@
+{
+  "source": {
+    "name": "World Bank Climate Change Knowledge Portal / CRU TS 4.09",
+    "dataset": "cru-x0.5 / tas / historical / cru_ts4.09",
+    "apiTemplate": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/{iso3}?_format=json",
+    "period": "1901-2024",
+    "displayPeriod": "1980-2024",
+    "baseline": "1991-2020",
+    "updateNote": "This module uses the latest country-level CRU TS 4.09 monthly values currently available through the World Bank CCKP API."
+  },
+  "countries": {
+    "united-kingdom": {
+      "iso3": "GBR",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/GBR?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 12.8,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 13,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 12.6,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -1
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 13.1,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 12.9,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -1
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 13.1,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 12.6,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 14.5,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -1
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 14.6,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 12.9,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 12.8,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 13,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 13.1,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -1
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -1
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 12.9,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 15.2,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 15.8,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 13.2,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 14.5,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 15.4,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 14.5,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 15.8,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 15.1,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 14.5,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 14.5,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 15.8,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 15.6,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -1
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 15.2,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 15.7,
+          "anomalyC": 1
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 15.7,
+          "anomalyC": 1
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 15.5,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 14.6,
+          "anomalyC": -0.1
+        }
+      ]
+    },
+    "france": {
+      "iso3": "FRA",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/FRA?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 18.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -2.9
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 19.1,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 16.2,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 16.2,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 18,
+          "anomalyC": -1
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 18.4,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 18,
+          "anomalyC": -1
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 18.3,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 18.6,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 19.9,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 19.3,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 19,
+          "anomalyC": 0
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 16,
+          "anomalyC": -3
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 18.6,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 17,
+          "anomalyC": -2
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 18.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 18.3,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 19.3,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 19.5,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 18.6,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 19.5,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 19,
+          "anomalyC": 0
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 18.6,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 18.3,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 18.4,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 20.4,
+          "anomalyC": 1.4
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 19,
+          "anomalyC": 0
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 19.4,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 18,
+          "anomalyC": -1
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 18.4,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 19.2,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 19,
+          "anomalyC": 0
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 18,
+          "anomalyC": -1
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 18.8,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 19.1,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 18.4,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 20.1,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 19.1,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 19.9,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 20.6,
+          "anomalyC": 1.6
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 20.3,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 19.6,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 19,
+          "anomalyC": 0
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 21.2,
+          "anomalyC": 2.2
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 20.3,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 19.8,
+          "anomalyC": 0.8
+        }
+      ]
+    },
+    "germany": {
+      "iso3": "DEU",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/DEU?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 15.5,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 18,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 15,
+          "anomalyC": -2.9
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 15.1,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 15.4,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 15.4,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -2
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 15.6,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 15.6,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -2
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 18.5,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 18,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 15.8,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 15.1,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 15.5,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 15.8,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 15.4,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 18.3,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 15.8,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 18.7,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 18.6,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 18.2,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 19.4,
+          "anomalyC": 1.5
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 18.1,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 18.2,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 18.1,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 18.8,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 18.2,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 18.4,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 19.6,
+          "anomalyC": 1.7
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 19.4,
+          "anomalyC": 1.5
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 18.6,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 18.3,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 19.5,
+          "anomalyC": 1.6
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 18.9,
+          "anomalyC": 1
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 18.9,
+          "anomalyC": 1
+        }
+      ]
+    },
+    "spain": {
+      "iso3": "ESP",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/ESP?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 20,
+          "anomalyC": -2
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 19.7,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 19.3,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 18.9,
+          "anomalyC": -3.1
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 19,
+          "anomalyC": -3
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 19.7,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 19.7,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 20,
+          "anomalyC": -2
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -3.3
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 22.1,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 21,
+          "anomalyC": -1
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 23,
+          "anomalyC": 1
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 22.4,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 22.5,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 22.8,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 22.5,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 22.9,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 22,
+          "anomalyC": 0
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 22.5,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 23.2,
+          "anomalyC": 1.2
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 23.4,
+          "anomalyC": 1.4
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 22.8,
+          "anomalyC": 0.8
+        }
+      ]
+    },
+    "italy": {
+      "iso3": "ITA",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/ITA?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 19.1,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 21,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 19.6,
+          "anomalyC": -2
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 18.8,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 19.1,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 21,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 19.1,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -3.1
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 19,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 19.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 18.9,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 19.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 19.6,
+          "anomalyC": -2
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 19.7,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 19.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 18.7,
+          "anomalyC": -2.9
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 19.6,
+          "anomalyC": -2
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 20,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 18.8,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 20,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 21.8,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 19.2,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 22,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 22,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 20,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 20,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 19.6,
+          "anomalyC": -2
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 19.7,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 19.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 19.2,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 19.2,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 19.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 20,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 19.6,
+          "anomalyC": -2
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 21.7,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 23.4,
+          "anomalyC": 1.8
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 21.8,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 21.6,
+          "anomalyC": 0
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 22.4,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 21.6,
+          "anomalyC": 0
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 22.9,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 21.6,
+          "anomalyC": 0
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 22.9,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 22.5,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 22.9,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 21.8,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 23.5,
+          "anomalyC": 1.9
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 22.7,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 23.1,
+          "anomalyC": 1.5
+        }
+      ]
+    },
+    "netherlands": {
+      "iso3": "NLD",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/NLD?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 15.1,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 14.7,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 14.8,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 17.9,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 14.8,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 14.8,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 17.4,
+          "anomalyC": 0
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 15,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 15.2,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 15.4,
+          "anomalyC": -2
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 15.8,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 16.2,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 18.5,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 17.5,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 15.1,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 14.5,
+          "anomalyC": -2.9
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 17.6,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 15.6,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 14.6,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 16,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 15,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 15.4,
+          "anomalyC": -2
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 18,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 15.6,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 15.1,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 15.4,
+          "anomalyC": -2
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 15.5,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 15.8,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 17.4,
+          "anomalyC": 0
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 18,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 15.6,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 15.5,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 15.3,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 16.6,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 17.9,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 15.7,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 18,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 17.9,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 17.7,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 16.2,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 16.2,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 17.6,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 18.9,
+          "anomalyC": 1.5
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 17.7,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 17,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 17.7,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -1
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 17.5,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 17.6,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 17.5,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 17.7,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 19,
+          "anomalyC": 1.6
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 18.7,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 18.2,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 17.7,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 18.8,
+          "anomalyC": 1.4
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 18.2,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 17.9,
+          "anomalyC": 0.5
+        }
+      ]
+    },
+    "portugal": {
+      "iso3": "PRT",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/PRT?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 21,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 19.9,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 20,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 19.1,
+          "anomalyC": -3.1
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 19.5,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 20.1,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -2
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 21,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 21,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 20.2,
+          "anomalyC": -2
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 20.4,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 21,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 19.7,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 19.8,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 22,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 19,
+          "anomalyC": -3.2
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 20.3,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 20.7,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 22.7,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 22.6,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 22.7,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 22,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 20.9,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 22.3,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 21,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 23.1,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 22.6,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 22.9,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 22.8,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -1
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 22,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 22.7,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 22.7,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 22.6,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 22.9,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 22.8,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 23,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 22.2,
+          "anomalyC": 0
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 22.5,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 23.5,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 23.6,
+          "anomalyC": 1.4
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 23,
+          "anomalyC": 0.8
+        }
+      ]
+    },
+    "greece": {
+      "iso3": "GRC",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/GRC?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 21.2,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 22.6,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 21.4,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 22.3,
+          "anomalyC": -1
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 22.6,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 21.3,
+          "anomalyC": -2
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 22.7,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 21,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 23.4,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 23.1,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 22.6,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 23.2,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 20.6,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 22.3,
+          "anomalyC": -1
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 22.5,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 23.1,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 22.4,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 23.1,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 23.7,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 22.8,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 21,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 23.2,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 22.5,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 22.9,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 22.4,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 23.1,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 22.4,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 22.8,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 22.4,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 22.7,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 23,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 22.4,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 21.8,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 21.9,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 20.5,
+          "anomalyC": -2.8
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 21.5,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 21.7,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 21.1,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 20.8,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 22.4,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 22.3,
+          "anomalyC": -1
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 23.2,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 21.6,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 22.1,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 22.2,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 22.9,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 22.7,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 22.6,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 22,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 23.6,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 23.6,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 23.5,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 23.7,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 23.3,
+          "anomalyC": 0
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 23.9,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 22.6,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 22.7,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 23,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 24.3,
+          "anomalyC": 1
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 23.8,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 23.2,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 23.7,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 23.2,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 24.6,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 23.4,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 22.9,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 22.9,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 24,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 23.9,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 23.6,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 24.1,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 23.6,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 24.2,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 24,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 24,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 25,
+          "anomalyC": 1.7
+        }
+      ]
+    },
+    "ireland": {
+      "iso3": "IRL",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/IRL?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 13,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 13,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 12.7,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 12.6,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 13.1,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 14.5,
+          "anomalyC": 0
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 12.5,
+          "anomalyC": -2
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 14.5,
+          "anomalyC": 0
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 14.5,
+          "anomalyC": 0
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 14.5,
+          "anomalyC": 0
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 13.1,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 12.9,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 15.1,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 12.9,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 13.8,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 13,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 13.6,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 13.2,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 12.9,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 13.4,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 15.2,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 15.6,
+          "anomalyC": 1.1
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 15.4,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 13.1,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 13.2,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 13.7,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 15,
+          "anomalyC": 0.5
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 15.9,
+          "anomalyC": 1.4
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 14.9,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 14.5,
+          "anomalyC": 0
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 14.5,
+          "anomalyC": 0
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 14.2,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 14,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 14.6,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 15.4,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 14.3,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 14.7,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 14.6,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 13.3,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 13.9,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 15.2,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 13.5,
+          "anomalyC": -1
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 14.8,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 14.4,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 15.1,
+          "anomalyC": 0.6
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 15.2,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 15.3,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 14.1,
+          "anomalyC": -0.4
+        }
+      ]
+    },
+    "poland": {
+      "iso3": "POL",
+      "status": "complete",
+      "sourceUrl": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/POL?_format=json",
+      "series": [
+        {
+          "year": 1901,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1902,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1903,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1904,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1905,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1906,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1907,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1908,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1909,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1910,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1911,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1912,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1913,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1914,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1915,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1916,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1917,
+          "summerTemperatureC": 18.8,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1918,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1919,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1920,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1921,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1922,
+          "summerTemperatureC": 17,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1923,
+          "summerTemperatureC": 15.9,
+          "anomalyC": -2.7
+        },
+        {
+          "year": 1924,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1925,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1926,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1927,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1928,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1929,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1930,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1931,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1932,
+          "summerTemperatureC": 18.2,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1933,
+          "summerTemperatureC": 17,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1934,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1935,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1936,
+          "summerTemperatureC": 18,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1937,
+          "summerTemperatureC": 18.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1938,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1939,
+          "summerTemperatureC": 18.8,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1940,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1941,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1942,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1943,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1944,
+          "summerTemperatureC": 18.2,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 1945,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1946,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1947,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1948,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1949,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1950,
+          "summerTemperatureC": 18,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1951,
+          "summerTemperatureC": 18.3,
+          "anomalyC": -0.3
+        },
+        {
+          "year": 1952,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1953,
+          "summerTemperatureC": 18.4,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1954,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1955,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1956,
+          "summerTemperatureC": 16.7,
+          "anomalyC": -1.9
+        },
+        {
+          "year": 1957,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1958,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1959,
+          "summerTemperatureC": 18.6,
+          "anomalyC": 0
+        },
+        {
+          "year": 1960,
+          "summerTemperatureC": 17.2,
+          "anomalyC": -1.4
+        },
+        {
+          "year": 1961,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1962,
+          "summerTemperatureC": 16,
+          "anomalyC": -2.6
+        },
+        {
+          "year": 1963,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1964,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1965,
+          "summerTemperatureC": 16.2,
+          "anomalyC": -2.4
+        },
+        {
+          "year": 1966,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1967,
+          "summerTemperatureC": 17.8,
+          "anomalyC": -0.8
+        },
+        {
+          "year": 1968,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1969,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1970,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1971,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1972,
+          "summerTemperatureC": 18,
+          "anomalyC": -0.6
+        },
+        {
+          "year": 1973,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 1974,
+          "summerTemperatureC": 16.4,
+          "anomalyC": -2.2
+        },
+        {
+          "year": 1975,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1976,
+          "summerTemperatureC": 17,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1977,
+          "summerTemperatureC": 16.8,
+          "anomalyC": -1.8
+        },
+        {
+          "year": 1978,
+          "summerTemperatureC": 16.1,
+          "anomalyC": -2.5
+        },
+        {
+          "year": 1979,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1980,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1981,
+          "summerTemperatureC": 17.4,
+          "anomalyC": -1.2
+        },
+        {
+          "year": 1982,
+          "summerTemperatureC": 17.9,
+          "anomalyC": -0.7
+        },
+        {
+          "year": 1983,
+          "summerTemperatureC": 18.4,
+          "anomalyC": -0.2
+        },
+        {
+          "year": 1984,
+          "summerTemperatureC": 16.3,
+          "anomalyC": -2.3
+        },
+        {
+          "year": 1985,
+          "summerTemperatureC": 16.9,
+          "anomalyC": -1.7
+        },
+        {
+          "year": 1986,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1987,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1988,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1989,
+          "summerTemperatureC": 17,
+          "anomalyC": -1.6
+        },
+        {
+          "year": 1990,
+          "summerTemperatureC": 17.3,
+          "anomalyC": -1.3
+        },
+        {
+          "year": 1991,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 1992,
+          "summerTemperatureC": 19.8,
+          "anomalyC": 1.2
+        },
+        {
+          "year": 1993,
+          "summerTemperatureC": 16.5,
+          "anomalyC": -2.1
+        },
+        {
+          "year": 1994,
+          "summerTemperatureC": 18.8,
+          "anomalyC": 0.2
+        },
+        {
+          "year": 1995,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 1996,
+          "summerTemperatureC": 17.1,
+          "anomalyC": -1.5
+        },
+        {
+          "year": 1997,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 1998,
+          "summerTemperatureC": 17.5,
+          "anomalyC": -1.1
+        },
+        {
+          "year": 1999,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2000,
+          "summerTemperatureC": 17.6,
+          "anomalyC": -1
+        },
+        {
+          "year": 2001,
+          "summerTemperatureC": 18.2,
+          "anomalyC": -0.4
+        },
+        {
+          "year": 2002,
+          "summerTemperatureC": 19.4,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2003,
+          "summerTemperatureC": 19.4,
+          "anomalyC": 0.8
+        },
+        {
+          "year": 2004,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 2005,
+          "summerTemperatureC": 17.7,
+          "anomalyC": -0.9
+        },
+        {
+          "year": 2006,
+          "summerTemperatureC": 18.9,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2007,
+          "summerTemperatureC": 18.9,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2008,
+          "summerTemperatureC": 18.6,
+          "anomalyC": 0
+        },
+        {
+          "year": 2009,
+          "summerTemperatureC": 18.1,
+          "anomalyC": -0.5
+        },
+        {
+          "year": 2010,
+          "summerTemperatureC": 19.3,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2011,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2012,
+          "summerTemperatureC": 18.7,
+          "anomalyC": 0.1
+        },
+        {
+          "year": 2013,
+          "summerTemperatureC": 19,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2014,
+          "summerTemperatureC": 18.5,
+          "anomalyC": -0.1
+        },
+        {
+          "year": 2015,
+          "summerTemperatureC": 19.5,
+          "anomalyC": 0.9
+        },
+        {
+          "year": 2016,
+          "summerTemperatureC": 19,
+          "anomalyC": 0.4
+        },
+        {
+          "year": 2017,
+          "summerTemperatureC": 18.9,
+          "anomalyC": 0.3
+        },
+        {
+          "year": 2018,
+          "summerTemperatureC": 20.1,
+          "anomalyC": 1.5
+        },
+        {
+          "year": 2019,
+          "summerTemperatureC": 19.9,
+          "anomalyC": 1.3
+        },
+        {
+          "year": 2020,
+          "summerTemperatureC": 19.3,
+          "anomalyC": 0.7
+        },
+        {
+          "year": 2021,
+          "summerTemperatureC": 19.6,
+          "anomalyC": 1
+        },
+        {
+          "year": 2022,
+          "summerTemperatureC": 20.1,
+          "anomalyC": 1.5
+        },
+        {
+          "year": 2023,
+          "summerTemperatureC": 19.6,
+          "anomalyC": 1
+        },
+        {
+          "year": 2024,
+          "summerTemperatureC": 20.3,
+          "anomalyC": 1.7
+        }
+      ]
+    }
+  }
+}

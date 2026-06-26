@@ -4,11 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "update:climate": "node scripts/update-climate-data.mjs",
+    "build": "npm run update:climate && next build",
     "start": "next start",
     "lint": "eslint ."
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "next": "^15.3.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

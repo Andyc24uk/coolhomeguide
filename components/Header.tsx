@@ -10,7 +10,7 @@ export function Header() {
           <LogoMark />
           <span>
             <span className="block font-serif text-xl font-bold leading-none tracking-normal">{siteConfig.name}</span>
-            <span className="hidden text-xs text-ink/68 sm:block">European heat, practical answers</span>
+            <span className="hidden text-xs text-ink/68 sm:block">European heat. Practical answers.</span>
           </span>
         </Link>
         <nav className="hidden items-center gap-5 text-sm font-semibold text-ink/78 lg:flex" aria-label="Primary navigation">

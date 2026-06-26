@@ -18,11 +18,11 @@ export default function PrivacyPolicyPage() {
         </p>
         <h2 className="mt-8 font-serif text-2xl font-bold text-ink">Information you provide</h2>
         <p>
-          If you contact the site or join a future email list, you may provide details such as your name, email address, and message. Use that information only to respond, send requested updates, or manage the relationship.
+          If you contact the site or join a future email list, you may provide details such as your name, email address, and message. We will use that information only to respond, send requested updates, or manage the relationship.
         </p>
         <h2 className="mt-8 font-serif text-2xl font-bold text-ink">Analytics and cookies</h2>
         <p>
-          Analytics are not configured in this starter build. If analytics, cookie banners, advertising pixels, or affiliate tracking are added later, this policy should explain what is collected and how visitors can manage preferences.
+          This site uses Vercel Analytics to understand basic site usage, such as page views and performance signals. Google Search Console may also be used to monitor search visibility and indexing. If cookie banners, advertising pixels, or additional affiliate tracking are added later, this policy should explain what is collected and how visitors can manage preferences.
         </p>
         <h2 className="mt-8 font-serif text-2xl font-bold text-ink">Affiliate links</h2>
         <p>

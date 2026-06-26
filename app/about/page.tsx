@@ -17,6 +17,9 @@ export default function AboutPage() {
       <p>
         The site is written for renters, homeowners, flat dwellers, families, remote workers, and people in older homes where heat now lingers long after sunset.
       </p>
+      <blockquote className="mt-6 rounded-[1.5rem] border border-slate/14 bg-comfort/75 p-5 font-serif text-lg italic leading-8 text-ink/78">
+        Cool Home Guide exists to help people make practical, evidence-based decisions about keeping their homes comfortable as European summers become warmer. We aim to explain rather than sensationalise, compare rather than promote, and recommend products only where they genuinely solve the problem being discussed.
+      </blockquote>
       <p>
         Product recommendation areas are prepared for affiliate links, but the current launch version uses placeholders. Installation quote matching may be added later for readers who want help comparing AC, mini-split, heat pump, or home cooling consultation options.
       </p>

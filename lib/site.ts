@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Cool Home Guide",
-  tagline: "Cooling advice for European homes that weren't built for heat.",
+  tagline: "Climate-informed cooling advice for European homes.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.coolhomeguide.com",
   email: "hello@coolhomeguide.com",
 };

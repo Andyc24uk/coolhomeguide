@@ -1,10 +1,14 @@
 # Cool Home Guide
 
-Cool Home Guide is a static, SEO-focused editorial site for practical cooling advice in European homes that were not built for heat.
+Cool Home Guide is a static, SEO-focused editorial site for climate-informed cooling advice in European homes.
 
 Live URL: https://www.coolhomeguide.com
 
-Core positioning: "Cooling advice for European homes that weren't built for heat."
+Core positioning: "Climate-informed cooling advice for European homes."
+
+Supporting line: "European heat. Practical answers."
+
+Editorial policy: Cool Home Guide exists to help people make practical, evidence-based decisions about keeping their homes comfortable as European summers become warmer. We aim to explain rather than sensationalise, compare rather than promote, and recommend products only where they genuinely solve the problem being discussed.
 
 ## Stack
 
@@ -56,6 +60,33 @@ Homepage copy and editorial modules live in:
 
 - `app/page.tsx`
 
+Country climate pages are generated from:
+
+- `app/climate/[country]/page.tsx`
+- `content/europeClimateData.ts`
+
+## Update climate data
+
+The homepage climate explorer reads a static cache from:
+
+- `content/climate/europe-cru-cache.json`
+
+Refresh it with:
+
+```bash
+npm run update:climate
+```
+
+`npm run build` also runs this update before building. The updater fetches country-level monthly CRU TS 4.09 `tas` values from the World Bank Climate Change Knowledge Portal API, then computes June-August summer means and 1991-2020 anomalies. The cache can hold the full 1901-2024 range, while the homepage chart displays the more readable 1980-2024 period.
+
+The v1 source is the World Bank CCKP CRU TS 4.09 country-level monthly timeseries endpoint:
+
+```text
+https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_timeseries_tas_timeseries_monthly_1901-2024_mean_historical_cru_ts4.09_mean/{iso3}?_format=json
+```
+
+See `docs/cckp-data-infrastructure.md` for the CCKP API/network investigation and the reason ERA5 country-level JSON is not used in the active v1 module.
+
 Shared brand settings live in:
 
 - `lib/site.ts`
@@ -83,7 +114,7 @@ Update each product's:
 
 Current buttons intentionally point to placeholders such as `#affiliate-placeholder` and `#quote-placeholder`. Replace them only after affiliate partners, product availability, warranty details, and retailer pages have been checked. Keep visible disclosure notes near product sections unless final legal guidance says otherwise.
 
-Do not add Amazon Associates wording unless real Amazon Associates links are active.
+Amazon Associates wording is included in the footer and affiliate disclosure. Keep it only while Amazon Associates links or qualifying purchase links are active.
 
 ## Main Routes
 
@@ -101,6 +132,16 @@ Do not add Amazon Associates wording unless real Amazon Associates links are act
 - `/affiliate-disclosure`
 - `/privacy-policy`
 - `/contact`
+- `/climate/united-kingdom`
+- `/climate/france`
+- `/climate/germany`
+- `/climate/spain`
+- `/climate/italy`
+- `/climate/netherlands`
+- `/climate/portugal`
+- `/climate/greece`
+- `/climate/ireland`
+- `/climate/poland`
 
 ## Deploy To Vercel
 
@@ -114,5 +155,6 @@ Do not add Amazon Associates wording unless real Amazon Associates links are act
 
 - Replace placeholder product and quote links when affiliate or installer partners are chosen.
 - Replace the contact form placeholder with a real form provider or email workflow.
-- Add sourced climate data before turning the "Europe is getting hotter" placeholder into a factual chart.
+- The homepage climate explorer uses a lightweight Europe SVG based on SimpleMaps.com, with only current climate dataset countries highlighted and clickable.
+- Add ERA5 country-level values later if CCKP exposes populated country JSON or if a separate reviewed NetCDF processing pipeline is built.
 - Review the privacy policy and affiliate disclosure against the actual analytics, email, hosting, and affiliate tools used at launch.
